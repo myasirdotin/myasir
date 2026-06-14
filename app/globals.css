@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* Enable Tailwind's `dark:` variant via a `.dark` class on <html>,
+   toggled by next-themes. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand palette: Ivory White, Deep Emerald Green, Gold */
+  --color-ivory: #faf7f0;
+  --color-ivory-soft: #f5f0e6;
+  --color-emerald: #0b3d2e;
+  --color-emerald-light: #14523f;
+  --color-emerald-dark: #062920;
+  --color-gold: #c9a227;
+  --color-gold-soft: #e3c567;
+  --color-charcoal: #1a1a1a;
+
+  /* Semantic tokens (light theme defaults) */
+  --color-background: var(--color-ivory);
+  --color-foreground: var(--color-charcoal);
+  --color-surface: #ffffff;
+  --color-accent: var(--color-emerald);
+  --color-accent-gold: var(--color-gold);
+  --color-border: color-mix(in srgb, var(--color-emerald) 12%, transparent);
+
+  /* Typography */
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Shape */
+  --radius-card: 1rem;
+  --shadow-card: 0 4px 20px -4px rgb(11 61 46 / 0.08);
+}
+
+.dark {
+  --color-background: #0e1512;
+  --color-foreground: var(--color-ivory);
+  --color-surface: #16201c;
+  --color-accent: var(--color-gold-soft);
+  --color-accent-gold: var(--color-gold);
+  --color-border: color-mix(in srgb, var(--color-ivory) 12%, transparent);
+  --shadow-card: 0 4px 20px -4px rgb(0 0 0 / 0.5);
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background-color: var(--color-gold);
+    color: var(--color-emerald-dark);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
