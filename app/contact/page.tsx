@@ -11,8 +11,7 @@ import { buildMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = buildMetadata({
   title: "Contact",
-  description:
-    "Get in touch with Yasir Rasool for collaborations, teaching inquiries, web development projects, or to learn more about The Khadeejah of Kashmir.",
+  description: "Get in touch with Yasir Rasool — about The Khadeejah of Kashmir, or anything else.",
   path: "/contact",
 });
 

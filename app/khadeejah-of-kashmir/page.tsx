@@ -5,7 +5,6 @@ import { EthicalCommerce } from "@/components/khadeejah/EthicalCommerce";
 import { TailoringConcept } from "@/components/khadeejah/TailoringConcept";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { khadeejah } from "@/data/khadeejah";
-import { siteConfig } from "@/data/site";
 import { buildMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = buildMetadata({
@@ -21,11 +20,6 @@ const organizationJsonLd = {
   name: khadeejah.name,
   url: khadeejah.url,
   description: khadeejah.vision,
-  founder: {
-    "@type": "Person",
-    name: siteConfig.name,
-    url: siteConfig.url,
-  },
 };
 
 export default function KhadeejahPage() {

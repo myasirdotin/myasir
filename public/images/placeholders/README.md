@@ -14,8 +14,6 @@ relevant component to render an `next/image` `<Image>` instead of
 | `khadeejah-banner.jpg` | The Khadeejah of Kashmir → Brand Hero | 1600 x 600 (16:6) |
 | `khadeejah-tailoring.jpg` | The Khadeejah of Kashmir → Tailoring Concept | 1000 x 1000 (square) |
 | `project-khadeejah.jpg` | Projects → The Khadeejah of Kashmir | 1280 x 720 (16:9) |
-| `project-ecommerce.jpg` | Projects → E-Commerce Platform | 1280 x 720 (16:9) |
-| `project-education.jpg` | Projects → Educational Projects | 1280 x 720 (16:9) |
 | `project-experiments.jpg` | Projects → Personal Coding Experiments | 1280 x 720 (16:9) |
 
 Keep images optimized (compressed JPG/WebP) for fast page loads.

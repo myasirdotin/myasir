@@ -9,7 +9,7 @@ import { buildMetadata } from "@/lib/metadata";
 export const metadata: Metadata = buildMetadata({
   title: "Projects",
   description:
-    "A selection of projects by Yasir Rasool, including The Khadeejah of Kashmir, an e-commerce platform, educational projects, and personal coding experiments.",
+    "A selection of projects by Yasir Rasool, including The Khadeejah of Kashmir and a few personal coding experiments.",
   path: "/projects",
 });
 
@@ -20,7 +20,7 @@ export default function ProjectsPage() {
         <SectionHeading
           eyebrow="Projects"
           title="Things I've built"
-          subtitle="A mix of brand work, web applications, and educational tools — built to learn, to teach, and to solve real problems."
+          subtitle="The Khadeejah of Kashmir, and a few smaller things — mostly built to learn."
           align="center"
         />
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

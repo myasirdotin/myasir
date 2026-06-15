@@ -1,8 +1,8 @@
-# Yasir Rasool — Personal Portfolio
+# Yasir Rasool — Personal Site
 
-A modern, mobile-first portfolio for **Yasir Rasool** — Computer Teacher,
-Entrepreneur, and Founder of [The Khadeejah of Kashmir](https://www.thekhadeejah.com),
-based in Srinagar, Jammu & Kashmir, India.
+A minimal, mobile-first site for **Yasir Rasool** — a learner building
+[The Khadeejah of Kashmir](https://www.thekhadeejah.com), based in Srinagar,
+Jammu & Kashmir, India.
 
 Built with Next.js (App Router), TypeScript, and Tailwind CSS, with dark/light
 mode, subtle animations, and full SEO support. Designed to be edited easily —
@@ -42,14 +42,14 @@ components/
   theme/              Dark/light mode toggle
   ui/                 Reusable building blocks (Button, Card, Badge, etc.)
   home/, about/,
-  khadeejah/, skills/,
+  khadeejah/,
   projects/, contact/ Page-specific sections
   shared/             Components shared across pages
   seo/                JSON-LD structured data helper
 data/                 All editable site content (see below)
 lib/                  Small utilities (class names, metadata helpers)
 types/                Shared TypeScript types
-public/               Static assets (icon, placeholder/resume notes)
+public/               Static assets (icon, placeholder notes)
 ```
 
 ## Updating Content
@@ -61,12 +61,8 @@ TypeScript objects/arrays — no need to touch components for routine updates:
 | --- | --- |
 | `data/site.ts` | Name, title, description, email, location, tagline, intro, footer tagline, and the site URL used for SEO |
 | `data/navigation.ts` | Items in the navbar and mobile menu |
-| `data/social.ts` | Social links (Facebook, Instagram, LinkedIn, GitHub, WhatsApp) — **replace the placeholder URLs** with your real profiles |
-| `data/skills.ts` | Skill cards shown on the `/skills` page |
+| `data/social.ts` | Social links (currently just WhatsApp) — see the TODO comments for adding Facebook, Instagram, LinkedIn, or GitHub |
 | `data/projects.ts` | Project cards on the Home and `/projects` pages — set `featured: true` to show a project on the Home page (max 3), and add/remove `demoUrl` / `githubUrl` to control which buttons appear |
-| `data/timeline.ts` | "Professional Journey" entries on the About page |
-| `data/stats.ts` | Quick statistics on the Home page |
-| `data/testimonials.ts` | Placeholder testimonials — replace with real feedback when available |
 | `data/khadeejah.ts` | All content for the "The Khadeejah of Kashmir" page (story, vision, values, tailoring concept, website URL) |
 
 ## Images
@@ -78,12 +74,6 @@ complete out of the box with no large assets to manage.
 To add real images later, drop files into `public/images/placeholders/`
 (see the README there for suggested filenames and sizes) and swap the
 relevant `<ImagePlaceholder />` for a Next.js `<Image />`.
-
-## Resume
-
-The "Resume" buttons in the navbar link to `/resume/resume.pdf`. Add your
-resume as `public/resume/resume.pdf` to enable the download — see
-`public/resume/README.md`.
 
 ## Contact Form
 
@@ -122,9 +112,10 @@ persists their choice.
 ### Changing the domain
 
 The site URL is set in `data/site.ts` (`siteConfig.url`, currently
-`https://www.myasir.in`) and is used for `metadataBase`, the sitemap,
+`https://imyasir.vercel.app`) and is used for `metadataBase`, the sitemap,
 `robots.txt`, and JSON-LD. Update it there if the domain changes — no other
-files need to change.
+files need to change. **TODO:** confirm the canonical domain (this Vercel
+URL, or a custom domain) and update `siteConfig.url` accordingly.
 
 ## Deploying to Vercel
 

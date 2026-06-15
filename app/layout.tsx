@@ -31,11 +31,11 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   keywords: [
     "Yasir Rasool",
-    "Kashmir entrepreneur",
     "The Khadeejah of Kashmir",
-    "web developer Srinagar",
-    "computer teacher Kashmir",
-    "Srinagar entrepreneur",
+    "Srinagar",
+    "Kashmir",
+    "modest fashion",
+    "Kashmiri heritage",
   ],
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
@@ -61,7 +61,6 @@ const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: siteConfig.name,
-  jobTitle: siteConfig.roles.join(", "),
   url: siteConfig.url,
   email: `mailto:${siteConfig.email}`,
   address: {

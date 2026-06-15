@@ -14,14 +14,6 @@ export interface SocialLink {
   icon: IconComponent;
 }
 
-export type SkillCategory = "Development" | "Tools & Platforms" | "Professional";
-
-export interface Skill {
-  name: string;
-  icon: IconComponent;
-  category: SkillCategory;
-}
-
 export interface Project {
   id: string;
   title: string;
@@ -32,24 +24,6 @@ export interface Project {
   demoUrl?: string;
   githubUrl?: string;
   featured?: boolean;
-}
-
-export interface TimelineItem {
-  year: string;
-  title: string;
-  description: string;
-}
-
-export interface Stat {
-  label: string;
-  value: number;
-  suffix?: string;
-}
-
-export interface Testimonial {
-  name: string;
-  role: string;
-  quote: string;
 }
 
 export interface ValueItem {

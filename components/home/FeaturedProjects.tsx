@@ -15,7 +15,7 @@ export function FeaturedProjects() {
         <SectionHeading
           eyebrow="Featured Work"
           title="Selected Projects"
-          subtitle="A few of the projects I've built and contributed to — spanning ethical commerce, education, and web development."
+          subtitle="What I'm currently building."
         />
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((project, index) => (

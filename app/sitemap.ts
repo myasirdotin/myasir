@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/data/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ["", "/about", "/khadeejah-of-kashmir", "/skills", "/projects", "/contact"];
+  const routes = ["", "/about", "/khadeejah-of-kashmir", "/projects", "/contact"];
 
   return routes.map((route) => ({
     url: `${siteConfig.url}${route}`,

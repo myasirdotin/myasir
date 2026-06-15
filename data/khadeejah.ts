@@ -6,7 +6,6 @@ import type { ValueItem } from "@/types";
 export const khadeejah = {
   name: "The Khadeejah of Kashmir",
   tagline: "Ethical elegance, rooted in Kashmiri heritage.",
-  // TODO: confirm/update the brand's live website URL.
   url: "https://www.thekhadeejah.com",
   story: [
     "The Khadeejah of Kashmir was founded with a simple belief: that modest fashion can be beautiful, ethical, and deeply connected to the place it comes from. Inspired by the textile heritage of Kashmir — its embroidery, craftsmanship, and centuries-old traditions — the brand brings that heritage into everyday, wearable pieces.",

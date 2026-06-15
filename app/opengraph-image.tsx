@@ -41,8 +41,17 @@ export default function OpengraphImage() {
           YR
         </div>
         <div style={{ fontSize: 64, fontWeight: 700, letterSpacing: 1 }}>{siteConfig.name}</div>
-        <div style={{ fontSize: 28, marginTop: 20, color: "#E3C567", letterSpacing: 4 }}>
-          {siteConfig.tagline.toUpperCase()}
+        <div
+          style={{
+            fontSize: 24,
+            marginTop: 20,
+            color: "#E3C567",
+            textAlign: "center",
+            maxWidth: 900,
+            padding: "0 40px",
+          }}
+        >
+          {siteConfig.tagline}
         </div>
       </div>
     ),

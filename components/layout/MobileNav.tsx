@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
-import { Download, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { navigation } from "@/data/navigation";
 import { cn } from "@/lib/utils";
 
@@ -52,15 +52,6 @@ export function MobileNav() {
                   </Link>
                 );
               })}
-              <a
-                href="/resume/resume.pdf"
-                download
-                onClick={() => setOpen(false)}
-                className="mt-1 inline-flex items-center justify-center gap-2 rounded-xl border border-gold px-3 py-2.5 text-sm font-medium text-foreground"
-              >
-                <Download className="h-4 w-4" />
-                Download Resume
-              </a>
             </nav>
           </motion.div>
         )}

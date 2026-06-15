@@ -12,38 +12,30 @@ export function MyStory() {
             <ImagePlaceholder label="Yasir Rasool" aspect="portrait" />
           </FadeIn>
           <div>
-            <SectionHeading eyebrow="My Story" title="From the classroom to entrepreneurship" />
+            <SectionHeading eyebrow="About" title="A learner, building a brand" />
             <div className="mt-6 space-y-4 text-base text-foreground/70">
               <FadeIn delay={0.05}>
                 <p>
-                  I&apos;m Yasir Rasool, based in Srinagar, Jammu &amp; Kashmir. My journey began
-                  in the classroom, where I taught computer science and digital literacy —
-                  helping students build confidence with technology, often for the first time.
+                  I&apos;m Yasir, from Srinagar, Kashmir. I don&apos;t think of myself by a
+                  job title — I think of myself as someone learning.
                 </p>
               </FadeIn>
               <FadeIn delay={0.1}>
                 <p>
-                  Alongside teaching, I spent years in the travel industry, working closely with
-                  people from all walks of life and learning how to run a service-driven business
-                  with care and reliability.
+                  Most of my time goes into{" "}
+                  <span className="font-medium text-emerald dark:text-gold-soft">
+                    The Khadeejah of Kashmir
+                  </span>
+                  , a modest-fashion project rooted in Kashmiri heritage. It&apos;s built on
+                  honest craft and measurement-based tailoring — garments made to fit the
+                  person wearing them, not a generic size chart.
                 </p>
               </FadeIn>
               <FadeIn delay={0.15}>
                 <p>
-                  That mix of education, hospitality, and curiosity eventually led me to web
-                  development. What started as self-taught HTML and CSS grew into building full
-                  websites, and later, founding{" "}
-                  <span className="font-medium text-emerald dark:text-gold-soft">
-                    The Khadeejah of Kashmir
-                  </span>{" "}
-                  — a modest-fashion brand rooted in Kashmiri heritage and ethical commerce.
-                </p>
-              </FadeIn>
-              <FadeIn delay={0.2}>
-                <p>
-                  Today, I bring all of these threads together: teaching, entrepreneurship, and
-                  technology — building digital experiences that are thoughtful, honest, and
-                  built to last.
+                  I learn the languages developers use, I like sharing what I learn, and I
+                  enjoy the slow work of playing with text and code until a problem gives
+                  way.
                 </p>
               </FadeIn>
             </div>
